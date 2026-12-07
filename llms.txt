@@ -1,0 +1,32 @@
+# Adriatec Web — Digital Studio
+
+> Adriatec Web is the independent digital-services business unit of Adriatec, based in Bar, Montenegro. It operates under the Adriatec group while serving its own web design, development, branding and SEO clients.
+
+## Language versions
+- https://web.adriatec.me/en/ — English
+- https://web.adriatec.me/me/ — Montenegrin
+- https://web.adriatec.me/tr/ — Turkish
+
+## Business identity
+- Brand / business unit: Adriatec Web
+- Parent company: Adriatec
+- Parent company website: https://adriatec.me/
+- Digital studio website: https://web.adriatec.me/
+- Email: info@adriatec.me
+- Location: Bar, Montenegro
+- Service area: Montenegro and international clients
+- Instagram: https://www.instagram.com/adriatec/
+
+## Services
+- Website design and responsive web design
+- Website and web application development
+- User interface (UI) and user experience (UX) design
+- Brand identity and visual design
+- Search engine optimization (SEO)
+- Digital solutions and integrations
+
+## Important clarification
+Portfolio visuals on the website may include demonstration concepts. They should not be represented as completed client projects unless the website explicitly identifies them as such.
+
+## Contact
+For project enquiries: info@adriatec.me.
